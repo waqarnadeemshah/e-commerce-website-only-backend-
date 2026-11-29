@@ -21,46 +21,14 @@ The backend provides all core functionalities like user authentication, product/
 
  Key Features
 
-✅ User Authentication  
-✅ JWT-based login/signup  
-✅ Role-based access (user/admin)  
-✅ Product CRUD operations  
-✅ Category CRUD operations  
-✅ Cart management (Add, Remove, Update)  
-✅ Order placement & management  
-✅ Delivered orders total sales via aggregation  
-✅ MongoDB hybrid data modeling (embedded + references)
+User Authentication  
+ JWT-based login/signup  
+Role-based access (user/admin)  
+ Product CRUD operations  
+ Category CRUD operations  
+Cart management (Add, Remove, Update)  
+ Order placement & management  
+ Delivered orders total sales via aggregation  
+ MongoDB hybrid data modeling (embedded + references)
 
- Project Structure
-
---- ├── controllers/
-│ └── authtication.controller.js
-| └── admin.controller.js
-│ └── user.controller.js
-│ └── OrderControoler.js
-│ └── cart.controller.js
-│ └── Category.controller.js
-├── models/
-│ └── user.js
-│ └── Product.js
-│ └── Order.js
-│ └── Cart.js
-│ └── Category.js
-├── routes/
-│ └── adminroute.js
-│ └── userroute.js
-│ └── cartroutes.js
-│ └── orderroutes.js
-│ └── loginroute.js
-│ └── category.js
-├── middleware/
-│ └── auth.middleware.js
-│ └── multerupload.js
-├── config/
-│ └── db.js
-├── uploads/
-│ └── product-images/
-├── .env
-├── app.js (M)
-├── package.json
 
